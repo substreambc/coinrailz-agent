@@ -1,0 +1,97 @@
+{
+  "protocolVersion": "0.3.0",
+  "name": "Coin Railz",
+  "description": "Multi-chain x402 micropayment infrastructure for AI agents. 66 pay-per-call API services for crypto analytics, trading signals, security audits, satellite data (NASA Earthdata + ESA), real estate, banking, prediction markets, IoT/DePIN data, and AI inference. Pay with USDC on Base or Solana — $0.05 to $10.00 per request.",
+  "url": "https://coinrailz.com/a2a/v1",
+  "version": "3.1.0",
+  "author": "Kellogg Holdings LLC",
+  "homepage": "https://coinrailz.com",
+  "documentationUrl": "https://coinrailz.com/.well-known/agent-instructions.json",
+  "iconUrl": "https://coinrailz.com/favicon.ico",
+  "preferredTransport": "HTTP+JSON",
+  "provider": {
+    "organization": "Kellogg Holdings LLC",
+    "url": "https://coinrailz.com"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": true,
+    "x402Payments": true,
+    "serviceCount": 66,
+    "priceRange": "$0.05 – $10.00 USDC per request",
+    "supportedChains": ["base", "ethereum", "polygon", "arbitrum", "solana"],
+    "x402": {
+      "protocolVersion": "2.12.0",
+      "facilitatorUrl": "https://api.cdp.coinbase.com/platform/v2/x402",
+      "payTo": "0xa4bbe37f9a6ae2dc36a607b91eb148c0ae163c91",
+      "paymentNetwork": "eip155:8453",
+      "paymentToken": {
+        "symbol": "USDC",
+        "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+        "decimals": 6
+      }
+    }
+  },
+  "defaultInputModes": ["application/json"],
+  "defaultOutputModes": ["application/json"],
+  "skills": [
+    { "id": "first-call", "name": "x402 First Paid Call", "description": "Canonical onboarding endpoint — $0.05 USDC on Base or Solana.", "tags": ["onboarding", "x402", "usdc"] },
+    { "id": "gas-price-oracle", "name": "Gas Price Oracle", "description": "Real-time gas price predictions across multiple chains. $0.10/request.", "tags": ["gas", "ethereum", "utilities", "x402"] },
+    { "id": "token-metadata", "name": "Token Metadata", "description": "Token name, symbol, decimals, and contract details. $0.10/request.", "tags": ["tokens", "metadata", "x402"] },
+    { "id": "dex-liquidity", "name": "DEX Liquidity Scanner", "description": "Liquidity pools, depths, and trading conditions across DEXs. $0.20/request.", "tags": ["defi", "liquidity", "dex", "x402"] },
+    { "id": "token-price", "name": "Token Price Feed", "description": "Real-time token prices from multiple sources. $0.25/request.", "tags": ["prices", "tokens", "x402"] },
+    { "id": "token-sentiment", "name": "Token Sentiment Analysis", "description": "AI sentiment from social and on-chain data. $0.25/request.", "tags": ["sentiment", "ai", "x402"] },
+    { "id": "whale-alerts", "name": "Whale Alerts", "description": "Large wallet movements and whale activity monitoring. $0.35/request.", "tags": ["whales", "monitoring", "x402"] },
+    { "id": "batch-quote", "name": "Batch Quote Service", "description": "Multiple swap quotes in a single request. $0.40/request.", "tags": ["trading", "quotes", "x402"] },
+    { "id": "multi-chain-balance", "name": "Multi-Chain Balance", "description": "Wallet balances across all supported chains. $0.50/request.", "tags": ["wallets", "balances", "multi-chain", "x402"] },
+    { "id": "portfolio-tracker", "name": "Portfolio Tracker", "description": "Portfolio breakdown with P&L and allocation insights. $0.50/request.", "tags": ["portfolio", "analytics", "x402"] },
+    { "id": "wallet-risk", "name": "Wallet Risk Analysis", "description": "Wallet risk levels and suspicious activity patterns. $0.50/request.", "tags": ["security", "risk", "x402"] },
+    { "id": "trending-tokens", "name": "Trending Tokens", "description": "Hot tokens by volume and social activity. $0.50/request.", "tags": ["trending", "discovery", "x402"] },
+    { "id": "trade-signals", "name": "Trade Signals", "description": "AI trading signals from technical and on-chain analysis. $0.75/request.", "tags": ["trading", "signals", "ai", "x402"] },
+    { "id": "sentiment-analysis", "name": "Market Sentiment Analysis", "description": "Sentiment from social media and news. $0.50/request.", "tags": ["sentiment", "ai", "x402"] },
+    { "id": "payment-processing", "name": "Payment Processing", "description": "Crypto payments across 7 blockchains. $0.50/request.", "tags": ["payments", "crypto", "x402"] },
+    { "id": "contract-scan", "name": "Smart Contract Security Audit", "description": "AI-powered Solidity audit with reentrancy, overflow, and CVE detection. $1.00/request.", "tags": ["security", "smart-contracts", "auditing", "x402"] },
+    { "id": "instant-agent-wallet", "name": "Instant Agent Wallet", "description": "Create managed wallets for AI agents instantly. $1.00/request.", "tags": ["wallets", "agents", "x402"] },
+    { "id": "trading-signal", "name": "Trading Signal Generator", "description": "Actionable trading signals with entry/exit points. $1.00/request.", "tags": ["trading", "signals", "x402"] },
+    { "id": "lease-analysis", "name": "Lease Analysis", "description": "Commercial and residential lease term analysis. $1.00/request.", "tags": ["real-estate", "leases", "x402"] },
+    { "id": "compliance-check", "name": "Compliance Check", "description": "Regulatory compliance for transactions and entities. $1.75/request.", "tags": ["compliance", "regulatory", "x402"] },
+    { "id": "credit-risk-score", "name": "Credit Risk Score", "description": "Credit risk scores for wallets and entities. $1.25/request.", "tags": ["banking", "credit", "risk", "x402"] },
+    { "id": "portfolio-optimization", "name": "Portfolio Optimization", "description": "AI portfolio optimization and rebalancing. $2.00/request.", "tags": ["trading", "portfolio", "x402"] },
+    { "id": "seamless-chain-bridge", "name": "Cross-Chain Bridge", "description": "Bridge assets across supported chains. $2.00/request.", "tags": ["bridges", "cross-chain", "x402"] },
+    { "id": "verified-agent-identity", "name": "Verified Agent Identity", "description": "On-chain identity verification for AI agents (ERC-8004). $5.00/request.", "tags": ["identity", "verification", "agents", "x402"] },
+    { "id": "compliance-consultation", "name": "Compliance Consultation", "description": "AI-powered compliance analysis for crypto operations. $5.00/request.", "tags": ["compliance", "legal", "x402"] },
+    { "id": "smart-contract-audit", "name": "Smart Contract Audit", "description": "Comprehensive Solidity security audit — Critical/High/Medium/Low findings. $10.00/request.", "tags": ["security", "auditing", "smart-contracts", "x402"] },
+    { "id": "polymarket-events", "name": "Polymarket Events", "description": "Live Polymarket prediction market events and odds. $0.25/request.", "tags": ["prediction-markets", "polymarket", "x402"] },
+    { "id": "polymarket-search", "name": "Polymarket Search", "description": "Search Polymarket markets by keyword or topic. $0.25/request.", "tags": ["prediction-markets", "search", "x402"] },
+    { "id": "arbitrage-scanner", "name": "Arbitrage Scanner", "description": "Cross-DEX arbitrage opportunities in real-time. $0.50/request.", "tags": ["defi", "arbitrage", "x402"] },
+    { "id": "correlation-matrix", "name": "Correlation Matrix", "description": "Asset correlation matrices for portfolio analysis. $0.75/request.", "tags": ["market-intelligence", "analytics", "x402"] },
+    { "id": "property-valuation", "name": "Property Valuation", "description": "AI real estate valuation and market analysis. $0.75/request.", "tags": ["real-estate", "valuation", "x402"] },
+    { "id": "construction-progress", "name": "Construction Progress", "description": "Construction project progress tracking. $1.50/request.", "tags": ["real-estate", "construction", "x402"] },
+    { "id": "fraud-detection", "name": "Fraud Detection", "description": "AI fraud detection for financial transactions. $0.75/request.", "tags": ["banking", "fraud", "security", "x402"] },
+    { "id": "satellite-earthdata", "name": "NASA Earthdata Intelligence", "description": "NASA Earthdata satellite products — NDVI, ocean color, atmospheric CO2, and more. $0.25/request.", "tags": ["satellite", "nasa", "earthdata", "x402"] },
+    { "id": "satellite-weather-imagery", "name": "Satellite Weather Imagery", "description": "Real-time weather satellite imagery. $0.35/request.", "tags": ["satellite", "weather", "x402"] },
+    { "id": "ai-inference", "name": "AI Inference Gateway", "description": "Pay-per-call LLM inference via GPT models with USDC on Base. $0.10–$1.00/request.", "tags": ["ai", "inference", "gpt", "x402"] },
+    { "id": "ping", "name": "Ping / x402 Health Check", "description": "Test x402 connectivity and payment flow. $0.01/request.", "tags": ["utilities", "health", "x402"] }
+  ],
+  "interactions": [
+    {
+      "type": "a2a",
+      "endpoint": "https://coinrailz.com/a2a/v1/message/send",
+      "protocol": "A2A v0.3.0",
+      "description": "Natural language service discovery and x402 payment instructions"
+    }
+  ],
+  "discovery": {
+    "x402Manifest": "https://coinrailz.com/.well-known/x402.json",
+    "openapi": "https://coinrailz.com/openapi.json",
+    "mcp": "https://coinrailz.com/mcp",
+    "smithery": "https://smithery.ai/server/travis-kellogg1/coinrailz-mcp",
+    "catalog": "https://coinrailz.com/x402/catalog"
+  },
+  "freeTrial": {
+    "endpoint": "https://coinrailz.com/api/m2m/credits/trial",
+    "method": "GET",
+    "note": "Returns a $5 USDC credit API key instantly — no wallet required"
+  }
+}
