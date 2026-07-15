@@ -16,3 +16,7 @@ Price range: $0.05 – $10.00 USDC per request. Pay on Base or Solana.
 - **Catalog:** https://coinrailz.com/x402/catalog
 - **Agent Card (live):** https://coinrailz.com/.well-known/agent-card.json
 
+## Partner Integrations
+
+- **[SNTL Helium DePIN × Coin Railz Cross-Verification Guide](docs/integrations/SNTL_HELIUM_CROSS_VERIFICATION.md):** Bi-directional cross-verification between Coin Railz satellite/IoT sensors (`66 skills`) and SNTL Helium's bare-metal DePIN threat datalake (`2,048,427 live SQL rows`). Features CDP multi-chain wallet provisioning (`agent-create-wallet`).
+
